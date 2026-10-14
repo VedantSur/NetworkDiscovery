@@ -10,9 +10,22 @@
 		FD63C445307F9A48004CD738 /* NetworkDiscovery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NetworkDiscovery.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FD63C454307FA757004CD738 /* Exceptions for "NetworkDiscovery" folder in "NetworkDiscovery" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FD63C444307F9A48004CD738 /* NetworkDiscovery */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FD63C447307F9A48004CD738 /* NetworkDiscovery */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FD63C454307FA757004CD738 /* Exceptions for "NetworkDiscovery" folder in "NetworkDiscovery" target */,
+			);
 			path = NetworkDiscovery;
 			sourceTree = "<group>";
 		};
@@ -241,8 +254,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QWB2S6CKYQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NetworkDiscovery/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Discover services advertised by devices on your local network";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -272,8 +288,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QWB2S6CKYQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NetworkDiscovery/Info.plist;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Discover services advertised by devices on your local network";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
